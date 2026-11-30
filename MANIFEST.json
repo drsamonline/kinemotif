@@ -2,6 +2,10 @@
   "schema": 1,
   "generator": "tools/manifest.mjs",
   "files": {
+    ".github/FUNDING.yml": {
+      "sha256": "1fce3e610589aa262a988247a93ea4282f3ae8ef82b3798282d3083039c97748",
+      "class": "tooling"
+    },
     ".github/workflows/ci.yml": {
       "sha256": "2a0fb55193034d68b607a17d70d198272d207ec17701dfbd20f0a33eb8a0c327",
       "class": "tooling"
@@ -43,7 +47,7 @@
       "class": "hand"
     },
     "README.md": {
-      "sha256": "6a6a10123ee098df747c60285b412ca2453ff89874cbbbd2cd6840ef9f2c855f",
+      "sha256": "ef55baeee26f41a47f48132e6a61ac5f4df751b541ceb8c0e2a82e38a9ca04b4",
       "class": "hand"
     },
     "SECURITY.md": {
@@ -90,6 +94,18 @@
       "sha256": "3e03ecc1d576bca845b3003f23f37a0b924dcdacf0c114e66b4b99a76895826b",
       "class": "hand"
     },
+    "docs/index.html": {
+      "sha256": "f772ee14d592f5f7e98b8ffd6351b4a1ccd854c728d83362f5153c8a8f00a687",
+      "class": "hand"
+    },
+    "docs/play/index.html": {
+      "sha256": "b74814045e027d1948a88df2afe6b0cf3144f25e1deb672055da9eaf76bc54ad",
+      "class": "hand"
+    },
+    "docs/play/manifest.webmanifest": {
+      "sha256": "360802765eb5993845cb4f5fa4224c98b87f35a9fb8525401a56349141cef153",
+      "class": "hand"
+    },
     "docs/project-format.md": {
       "sha256": "a1b0afc52c013009508e034da50e6ac866762df899f74326feb069b2f15428a9",
       "class": "hand"
@@ -102,28 +118,36 @@
       "sha256": "b305637d93a080ea8283b293efde1b0fd737d101e8f2f6f44476d6f9ff0e6a01",
       "class": "hand"
     },
+    "docs/robots.txt": {
+      "sha256": "ad53c1434044e4019d1c5d8ccbf02dcbd7135b9368b023452cfe82b7b129644c",
+      "class": "hand"
+    },
+    "docs/sitemap.xml": {
+      "sha256": "a0349a30dee15b6d36cff2df2cc1c6d8a90a84dc1682eb4e414b074255c1c8da",
+      "class": "hand"
+    },
     "examples/alan-watts.html": {
-      "sha256": "48e5d236e800b31bdc485e733ce21a3f21281f694d6d0784c7eb9c144b7925ed",
+      "sha256": "d4ccb5aec2b5736b873ddf295f7aef4ef7f455a8cd56bf4a71851e1eec2d7763",
       "class": "generated"
     },
     "examples/all-styles.html": {
-      "sha256": "e9b03c9a3df576f8fc7b4f5c663c96720da74e85e56d7c4a216a0af697cd31d2",
+      "sha256": "12bde20b76a9cb378a27bd1a5f3f51174cbfc40ead9b983a30fe62e79d8b6464",
       "class": "generated"
     },
     "examples/night-city.html": {
-      "sha256": "93faee6bbc541ba11f57583a9daf502bfc071eb994edc077561ddcee304d95c0",
+      "sha256": "b38227d1be1482556a9896e3a1afcffa641f6aac6320a0f3212a033196cd1c25",
       "class": "generated"
     },
     "examples/seed-to-tree.html": {
-      "sha256": "35ee0baf26ca3bac92b687c5ae9932ca30107568e65bb2c1d840609c8ca040fb",
+      "sha256": "32396aaea798e3c9dd797d0a915a6f833e205d2a3b9f51e1c701a4d119da4157",
       "class": "generated"
     },
     "examples/ship-fast.html": {
-      "sha256": "3872c5b708f02ab7443e383d647db14713a4f4049c4e17b6f9a728b5654e30f7",
+      "sha256": "a4294100f04b4d0c1eafedc6f1fb1a361a5ba01a8d60972efc65c78b38dd85c9",
       "class": "generated"
     },
     "examples/water-cycle.html": {
-      "sha256": "7f96db92a4c20e5fa496030c8f51f68c04a3602f60b14bbcb9fba2a00c95fe8a",
+      "sha256": "1c776b532b5960383a89c42db85917fba7b625ed22c6857b794a6d1caa957397",
       "class": "generated"
     },
     "favicon.svg": {
@@ -131,7 +155,7 @@
       "class": "asset"
     },
     "index.html": {
-      "sha256": "bc31b8d7a41aca2eb342532d525793cfdef8902dd1ab8cc477c67499f3e1a734",
+      "sha256": "70ba2cd06d4baedb32a9b549f1805df9f756e07a070d6981e1227e30829ec46c",
       "class": "hand"
     },
     "manifest.webmanifest": {
@@ -163,7 +187,7 @@
       "class": "source"
     },
     "studio/kinemotif.html": {
-      "sha256": "ad027f61feb62120a5beedf34aed17e6d223cd6a81b34fc88c87170fa0d83bcf",
+      "sha256": "2b85bc6291c478edfb39fe28ca8add02a4e241288362d16ba380ecbbb44a7fe7",
       "class": "generated"
     },
     "tools/check-links.mjs": {
@@ -189,36 +213,6 @@
     "tools/render-check.mjs": {
       "sha256": "92172e8bd14b0d4f7ddffa654d49e2fa2b8e2eb524625ecfb457b0a1da716866",
       "class": "tooling"
-    },
-    "docs/index.html": {
-      "sha": "ed3beb88ba97c30e70c0cc68f403d2a7f89efa04",
-      "producer": "app-deliver@2026-11-04",
-      "class": "generated",
-      "at": "2026-11-16T13:29:00Z"
-    },
-    "docs/robots.txt": {
-      "sha": "4cbdd4bb2294787d77d9aa7770aff5e4b3a44a47",
-      "producer": "app-deliver@2026-11-04",
-      "class": "generated",
-      "at": "2026-11-16T13:29:05Z"
-    },
-    "docs/sitemap.xml": {
-      "sha": "a5a9dd68681d56ea691fcd8bd5076ad7c2c12ba5",
-      "producer": "app-deliver@2026-11-04",
-      "class": "generated",
-      "at": "2026-11-16T13:29:08Z"
-    },
-    "docs/play/index.html": {
-      "sha": "355a3d52a23fc297b0a9e6eef7a90114ca935ac8",
-      "producer": "app-deliver@2026-11-04",
-      "class": "generated",
-      "at": "2026-11-16T13:29:12Z"
-    },
-    "docs/play/manifest.webmanifest": {
-      "sha": "c4c154b92c69c32619f0c58a9178a9b21e5ce55d",
-      "producer": "app-deliver@2026-11-04",
-      "class": "generated",
-      "at": "2026-11-16T13:29:16Z"
     }
   }
 }
