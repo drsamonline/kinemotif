@@ -1,5 +1,11 @@
 # Kinemotif
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="kinemotif — A single-file HTML animation studio: turn a paragraph into a moving, scored presentation. Six art styles, real shape morphing, a procedurally synthesised soundtrack, and a one-file offline HTML export." width="100%">
+</p>
+<!-- visual:end -->
+
 **Turn a paragraph into a moving, scored presentation — in one HTML file.**
 
 **[▶ Try it live](https://drsamonline.github.io/kinemotif/)** · **[Open the studio](https://drsamonline.github.io/kinemotif/studio/kinemotif.html)**
