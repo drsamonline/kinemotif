@@ -47,7 +47,7 @@
       "class": "hand"
     },
     "README.md": {
-      "sha256": "ef55baeee26f41a47f48132e6a61ac5f4df751b541ceb8c0e2a82e38a9ca04b4",
+      "sha256": "7a0204bbf22f893a99a67ee3d52e7ea60a624417aa409df65d7384d4a86980ea",
       "class": "hand"
     },
     "SECURITY.md": {
@@ -60,6 +60,10 @@
     },
     "assets/night-city.png": {
       "sha256": "96b586fbf1b2ff99eae414e434718f560ea20c76e0bec46afaf90fd4f7444750",
+      "class": "asset"
+    },
+    "assets/readme/card.svg": {
+      "sha256": "cb18465d29b883fa387b86b50bb34fdd3cc52fa2272cfab44ddc4933e305224b",
       "class": "asset"
     },
     "assets/seed-to-tree.png": {
